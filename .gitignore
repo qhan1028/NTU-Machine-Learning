@@ -17,3 +17,29 @@ spec/*
 *.pdf
 *.zip
 *.tar
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Data / model artifacts
+*.h5
+*.ckpt
+*.npy
+*.npz
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
